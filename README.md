@@ -30,3 +30,22 @@
 ```bash
 git clone https://github.com/你的用户名/你的仓库名.git
 cd 你的仓库名
+
+### 2. 安装依赖
+pip install -r requirements.txt
+
+### 3. 运行应用
+streamlit run app.py
+
+### 4. 配置说明
+ 配置说明
+打开网页侧边栏（Sidebar）。
+API Key: 输入你的大模型 API Key。
+Base URL:
+如果使用 OpenAI，填 https://api.openai.com/v1
+如果使用 DeepSeek (深度求索)，填 https://api.deepseek.com
+模型名称:
+OpenAI: gpt-4o-mini 或 gpt-3.5-turbo
+DeepSeek: deepseek-chat
+
+
