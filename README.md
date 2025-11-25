@@ -49,4 +49,10 @@ Base URL:
 OpenAI: gpt-4o-mini 或 gpt-3.5-turbo
 DeepSeek: deepseek-chat
 
+### 网站截图
+
+<img width="1280" height="764" alt="test-2" src="https://github.com/user-attachments/assets/37469c5c-e507-453c-a42c-3f3547551452" />
+<img width="1280" height="764" alt="test-1" src="https://github.com/user-attachments/assets/ef7440b9-d7b1-4790-b8a1-9a52111b4557" />
+<img width="1280" height="764" alt="test-0" src="https://github.com/user-attachments/assets/73f6fd6a-3d14-420f-8b7f-3d0a5c35dca8" />
+
 
