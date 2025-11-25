@@ -30,6 +30,7 @@
 ```bash
 git clone https://github.com/你的用户名/你的仓库名.git
 cd 你的仓库名
+```
 
 ### 2. 安装依赖
 pip install -r requirements.txt
